@@ -1,0 +1,66 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "sokoban.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "overworld type 2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "overworld with shadows.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "sokoban.tmx": {
+            "expandedGroupLayers": [
+                5
+            ],
+            "scale": 0.7904296875,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 452.28564368668145,
+                "y": 542.1102050901903
+            }
+        },
+        "sokoban.tsx": {
+            "scaleInDock": 1
+        },
+        "tester.tmx": {
+            "scale": 0.7904296875,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 502.2584630590561,
+                "y": 1025.3916481344206
+            }
+        }
+    },
+    "last.imagePath": "C:/Users/USER/Desktop/sokoban/Graphics",
+    "map.height": 64,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 64,
+    "openFiles": [
+        "overworld type 2.tsx",
+        "tester.tmx",
+        "overworld with shadows.tsx",
+        "sokoban.tmx"
+    ],
+    "project": "test.tiled-project",
+    "recentFiles": [
+        "overworld type 2.tsx",
+        "tester.tmx",
+        "overworld with shadows.tsx",
+        "sokoban.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}
